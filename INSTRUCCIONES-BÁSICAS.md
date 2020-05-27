@@ -4,5 +4,14 @@ Usaremos **Three.js r96**, una versión anterior a la actual, para la que ha com
 # Contenido del proyecto
 [Este proyecto](https://github.com/RobVivo/RobVivo.github.io) contiene lo siguiente:
 * Las bibliotecas básicas compatibles con Three.js r96 en la carpeta `lib`
-* Algunos media en las carpetas `imagenes` y `videos`
-* Algunos modelos externos 
+* Algunos media en las carpetas `images` y `videos`
+* Algunos modelos externos en `models`
+* Código javascript de ayuda para el trabajo directo con WebGL en la carpeta `js`
+* Algún ejemplo de trabajo con Three.js en la carpeta `threejs`
+* Código html de carga de página de los ejemplos 
+# Objetivo
+El objetivo de este proyecto es servir como plantilla de cada uno de los proyectos que se vayan a realizar con Three.js r96 y [GitHub Pages](https://pages.github.com/)
+# Modo de empleo
+Para utilizar este proyecto como plantillas procederemos así:
+1. Crear una cuenta en [GitHub](https://github.com) si no disponemos de ella -> https://github.com/micuenta
+2. Crear un proyecto de GitHub Pages vacío siguiendo las instrucciones -> https://github.com/micuenta/micuenta.github.io
