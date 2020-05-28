@@ -15,3 +15,9 @@ El objetivo de este proyecto es servir como plantilla de cada uno de los proyect
 Para utilizar este proyecto como plantillas procederemos así:
 1. Crear una cuenta en [GitHub](https://github.com) si no disponemos de ella -> https://github.com/micuenta
 2. Crear un proyecto de GitHub Pages vacío siguiendo las instrucciones -> https://github.com/micuenta/micuenta.github.io
+3. Clonar este proyecto y el propio en local
+```shell
+$ cd ~user/repos
+$ git clone https://github.com/RobVivo/RobVivo.gituhub.io.git 
+$ git clone https://github.com/micuenta/micuenta.github.io.git
+```
