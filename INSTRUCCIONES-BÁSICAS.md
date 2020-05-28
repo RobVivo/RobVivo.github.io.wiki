@@ -18,6 +18,16 @@ Para utilizar este proyecto como plantillas procederemos así:
 3. Clonar este proyecto y el propio en local
 ```shell
 $ cd ~user/repos
-$ git clone https://github.com/RobVivo/RobVivo.gituhub.io.git 
+$ git clone https://github.com/RobVivo/RobVivo.github.io.git 
 $ git clone https://github.com/micuenta/micuenta.github.io.git
 ```
+4. Copiar el contenido del proyecto *RobVivo.github.io* a *micuenta.github.io* y subir al repositorio
+```shell
+$ cp -r RobVivo.github.io/* micuenta.github.io
+$ cd micuenta.github.io
+$ git add --all
+$ git commit -m "Initial load"
+$ git push origin master
+```
+5. Comprobar que todo funciona
+Abrir el navegador y escribir la URL https://
