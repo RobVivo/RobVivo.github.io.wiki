@@ -29,5 +29,9 @@ $ git add --all
 $ git commit -m "Initial load"
 $ git push origin master
 ```
-5. Comprobar que todo funciona
-Abrir el navegador y escribir la URL https://
+5. Comprobar que todo funciona     
+Abrir el navegador y escribir la URL https://micuenta.github.io     
+Se debe ver un cubo RGB girando con símbolos en las caras que se puede manipular con el ratón.
+6. Incorporar código propio    
+Hay dos opciones: trabajar en local y subir los cambios al repositorio o trabajar directamente sobre el repositorio en github. En cualquier caso, si por ejemplo se ha incorporado la nueva página `proyecto.html` al raíz del proyecto, la URL de carga es https://micuenta.github.io/proyecto.html     
+# Resumen
