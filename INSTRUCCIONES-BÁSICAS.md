@@ -9,6 +9,10 @@ Usaremos **Three.js r96**, una versión anterior a la actual, para la que se ha 
 * Código javascript de ayuda para el trabajo directo con WebGL en la carpeta `js`
 * Algún ejemplo de trabajo con Three.js en la carpeta `threejs`
 * Código html de carga de página de los ejemplos 
+
+Este proyecto no contiene:
+* La documentación relativa a la versión **Three.js r96**. Para acceder a esa documentación (y al código en general) debe entrar en el [proyecto Three.js](https://github.com/mrdoob/three.js/) y seleccionar el *tag* **r96**. Opcionalmente puede clonar el proyecto en local.
+
 # Objetivo
 El objetivo de este proyecto es servir como plantilla de cada uno de los proyectos que se vayan a realizar con Three.js r96 y [GitHub Pages](https://pages.github.com/)
 # Modo de empleo
