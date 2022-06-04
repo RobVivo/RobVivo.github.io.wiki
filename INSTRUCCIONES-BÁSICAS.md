@@ -30,7 +30,7 @@ $ cp -r RobVivo.github.io/* micuenta.github.io
 $ cd micuenta.github.io
 $ git add --all
 $ git commit -m "Initial load"
-$ git push origin master
+$ git push origin
 ```
 5. Comprobar que todo funciona     
 Abrir el navegador y escribir la URL https://micuenta.github.io     
