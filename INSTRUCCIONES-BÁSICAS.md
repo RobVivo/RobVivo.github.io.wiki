@@ -7,7 +7,7 @@ Usaremos **Three.js r140**, una versión anterior a la actual, para la que se ha
 * Algunos media en las carpetas `images` y `videos`
 * Algunos modelos externos en `models`
 * Código javascript de ayuda para el trabajo directo con WebGL y Threejs en la carpeta `js`
-* Código html de carga de página de los ejemplos 
+* Código html de carga de página de la aplicación de test
 
 Este proyecto no contiene:
 * La documentación relativa a la versión **Three.js r140**. Para acceder a esa documentación (y al código en general) debe entrar en el [proyecto Three.js](https://github.com/mrdoob/three.js/) y seleccionar el *tag* **r140**. Opcionalmente puede clonar el proyecto en local.
@@ -36,6 +36,6 @@ $ git push origin
 Abrir el navegador y escribir la URL https://micuenta.github.io     
 Se debe ver un cubo RGB girando con símbolos en las caras que se puede manipular con el ratón.
 6. Incorporar código propio    
-Hay dos opciones: trabajar en local y subir los cambios al repositorio o trabajar directamente sobre el repositorio en github. En cualquier caso, si por ejemplo se ha incorporado la nueva página `proyecto.html` al raíz del proyecto, la URL de carga es https://micuenta.github.io/proyecto.html     
+Hay dos opciones: trabajar en local y subir los cambios al repositorio o trabajar directamente sobre el repositorio en github. En cualquier caso, si por ejemplo se ha incorporado la nueva página `proyecto.html` a la raíz del proyecto, la URL de carga es https://micuenta.github.io/proyecto.html     
 # Resumen
 En este documento se explica cómo cargar un proyecto con las bibliotecas básicas de **Three.js r140** y cómo crear una nueva página de carga de una aplicación web 3D propia usando el servidor de GitHub Pages.
